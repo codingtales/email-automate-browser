@@ -1,0 +1,36 @@
+{
+  "name": "email-automate-browser",
+  "version": "1.0.0",
+  "description": "Browser automation project for generating cold emails using Claude AI",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "fresh": "node index.js --fresh-start",
+    "continue": "node index.js --continue",
+    "retry": "node index.js --retry-failed",
+    "clean": "rm -rf output/*",
+    "strict": "node index.js --strictness high",
+    "moderate": "node index.js --strictness moderate",
+    "lenient": "node index.js --strictness low"
+  },
+  "keywords": [
+    "automation",
+    "email",
+    "claude",
+    "leads",
+    "browser"
+  ],
+  "author": "Mayank Kasturia",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^24.15.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "dotenv": "^16.0.0",
+    "node-fetch": "^3.3.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
